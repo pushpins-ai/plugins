@@ -12,7 +12,7 @@
   "repository": "https://github.com/pushpins-ai/plugins",
   "icon": "./logo.png",
   "documentationUrl": "https://app.pushpins.ai/settings/connectors",
-  "supportUrl": "mailto:hello@pushpins.ai",
+  "supportUrl": "https://pushpins.ai/support/",
   "privacyPolicyUrl": "https://pushpins.ai/privacy/",
   "termsOfServiceUrl": "https://pushpins.ai/terms/"
 }

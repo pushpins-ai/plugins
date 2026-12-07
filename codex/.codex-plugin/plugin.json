@@ -7,6 +7,19 @@
     "email": "hello@pushpins.ai",
     "url": "https://pushpins.ai"
   },
+  "homepage": "https://pushpins.ai",
+  "repository": "https://github.com/pushpins-ai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "pushpins",
+    "short-form video",
+    "tiktok",
+    "instagram reels",
+    "youtube shorts",
+    "content research"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "PushPins",
     "shortDescription": "Your short-form video research",
@@ -20,7 +33,7 @@
       "Video analysis"
     ],
     "websiteURL": "https://pushpins.ai",
-    "supportURL": "mailto:hello@pushpins.ai",
+    "supportURL": "https://pushpins.ai/support/",
     "privacyPolicyURL": "https://pushpins.ai/privacy/",
     "termsOfServiceURL": "https://pushpins.ai/terms/",
     "defaultPrompt": [
@@ -28,7 +41,68 @@
       "Recap the TikTok channel of a creator I follow.",
       "What are the top videos in my watchlist this month?"
     ],
+    "brandColor": "#E5432C",
     "logo": "./assets/logo.png",
-    "composerIcon": "./assets/composer-icon.svg"
+    "composerIcon": "./assets/composer-icon.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/whoami/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Top formats across PushPins",
+              "prompt": "What formats are working right now?",
+              "tools_triggered": "top_formats",
+              "expected_behavior": "Summarizes the top performing short-form formats, citing example videos with their PushPins links."
+            },
+            {
+              "description": "Recap a named channel",
+              "prompt": "Recap wickandwhimsy's TikTok channel for me.",
+              "tools_triggered": "get_channel_recap",
+              "expected_behavior": "A brief on the channel's focus, recent topics and performance with 2-3 example videos and their PushPins links."
+            },
+            {
+              "description": "Top videos from the Watchlist",
+              "prompt": "What are the best performing videos in my watchlist?",
+              "tools_triggered": "search_my_videos",
+              "expected_behavior": "Lists the best performing Watchlist videos with metrics and PushPins links."
+            },
+            {
+              "description": "Hook types from the Watchlist",
+              "prompt": "What hooks are working best for creators I follow?",
+              "tools_triggered": "top_hooks",
+              "expected_behavior": "Groups the Watchlist's hooks into types with example spoken hooks and PushPins links."
+            },
+            {
+              "description": "Discover new channels",
+              "prompt": "Find me new channels similar to the ones I follow.",
+              "tools_triggered": "discover_channels",
+              "expected_behavior": "Recommends channels not already on the Watchlist with handle, platform and why each fits."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Publishing isn't supported",
+              "prompt": "Post this video to my TikTok account."
+            },
+            {
+              "description": "Billing changes aren't supported",
+              "prompt": "Upgrade my PushPins plan."
+            },
+            {
+              "description": "Unrelated request",
+              "prompt": "What's the weather in New York today?"
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "PushPins doesn't sell products or take payments in ChatGPT or Codex."
+      },
+      "publication": {
+        "release_notes": "Initial release: top videos from your Watchlist and across PushPins, channel recaps and discovery, the topics, hooks and formats that work, video analysis, ideas and your own channel analytics, with 16 shortcut skills."
+      }
+    }
   }
 }
