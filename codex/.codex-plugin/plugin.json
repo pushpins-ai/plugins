@@ -59,9 +59,9 @@
             },
             {
               "description": "Recap a named channel",
-              "prompt": "Recap wickandwhimsy's TikTok channel for me.",
+              "prompt": "Recap dylanjahraus's Instagram channel for me.",
               "tools_triggered": "get_channel_recap",
-              "expected_behavior": "A brief on the channel's focus, recent topics and performance with 2-3 example videos and their PushPins links."
+              "expected_behavior": "A brief on dylanjahraus's focus, recent topics, performance and trend with 2-3 example videos and their PushPins links."
             },
             {
               "description": "Top videos from the Watchlist",
