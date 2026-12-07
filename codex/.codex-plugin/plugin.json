@@ -1,0 +1,34 @@
+{
+  "name": "pushpins",
+  "version": "1.0.0",
+  "description": "PushPins finds the short-form videos that beat their creator's usual views, breaks down why they worked (hook, format, structure, topic) and turns them into ideas for your niche. Recap channels, see which topics, hooks and formats are working in your Watchlist or across PushPins, discover new channels and analyze any video.",
+  "author": {
+    "name": "PushPins",
+    "email": "hello@pushpins.ai",
+    "url": "https://pushpins.ai"
+  },
+  "interface": {
+    "displayName": "PushPins",
+    "shortDescription": "Your short-form video research",
+    "longDescription": "PushPins finds the short-form videos that beat their creator's usual views, breaks down why they worked (hook, format, structure, topic) and turns them into ideas for your niche. Recap channels, see which topics, hooks and formats are working in your Watchlist or across PushPins, discover new channels and analyze any video.",
+    "developerName": "PushPins",
+    "category": "Creativity",
+    "capabilities": [
+      "Top videos from your Watchlist and across PushPins",
+      "Channel recaps and discovery",
+      "Topics, hooks and formats that work",
+      "Video analysis"
+    ],
+    "websiteURL": "https://pushpins.ai",
+    "supportURL": "mailto:hello@pushpins.ai",
+    "privacyPolicyURL": "https://pushpins.ai/privacy/",
+    "termsOfServiceURL": "https://pushpins.ai/terms/",
+    "defaultPrompt": [
+      "What hooks are working in my watchlist?",
+      "Recap the TikTok channel of a creator I follow.",
+      "What are the top videos in my watchlist this month?"
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/composer-icon.svg"
+  }
+}

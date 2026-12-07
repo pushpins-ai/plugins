@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pushpins": {
+      "type": "http",
+      "url": "https://mcp.pushpins.ai/"
+    }
+  }
+}

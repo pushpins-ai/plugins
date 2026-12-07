@@ -1,0 +1,15 @@
+{
+  "name": "pushpins",
+  "owner": {
+    "name": "PushPins",
+    "url": "https://pushpins.ai"
+  },
+  "description": "PushPins plugins for short-form video research",
+  "plugins": [
+    {
+      "name": "pushpins",
+      "source": "./claude",
+      "description": "Your short-form video research for Instagram, TikTok and YouTube Shorts"
+    }
+  ]
+}

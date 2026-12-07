@@ -1,0 +1,21 @@
+{
+  "name": "pushpins",
+  "version": "1.0.0",
+  "description": "Your short-form video research for Instagram, TikTok and YouTube Shorts",
+  "author": {
+    "name": "PushPins",
+    "url": "https://pushpins.ai"
+  },
+  "homepage": "https://pushpins.ai",
+  "repository": "https://github.com/pushpins-ai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "pushpins",
+    "short-form video",
+    "tiktok",
+    "instagram reels",
+    "youtube shorts",
+    "content research"
+  ],
+  "logo": "logo.png"
+}

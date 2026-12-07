@@ -1,0 +1,23 @@
+{
+  "name": "pushpins",
+  "displayName": "PushPins",
+  "version": "1.0.0",
+  "description": "Your short-form video research for Instagram, TikTok and YouTube Shorts",
+  "author": {
+    "name": "PushPins"
+  },
+  "homepage": "https://pushpins.ai",
+  "repository": "https://github.com/pushpins-ai/plugins",
+  "license": "MIT",
+  "logo": "logo.png",
+  "keywords": [
+    "pushpins",
+    "short-form video",
+    "tiktok",
+    "instagram reels",
+    "youtube shorts",
+    "content research"
+  ],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}

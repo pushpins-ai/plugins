@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pushpins": {
+      "type": "http",
+      "url": "https://mcp.pushpins.ai/",
+      "oauth_resource": "https://mcp.pushpins.ai/"
+    }
+  }
+}

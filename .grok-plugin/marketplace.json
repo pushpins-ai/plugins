@@ -1,0 +1,17 @@
+{
+  "name": "pushpins",
+  "owner": {
+    "name": "PushPins"
+  },
+  "description": "PushPins plugins for short-form video research",
+  "plugins": [
+    {
+      "name": "pushpins",
+      "source": {
+        "type": "local",
+        "path": "./grok-build"
+      },
+      "description": "Your short-form video research for Instagram, TikTok and YouTube Shorts"
+    }
+  ]
+}

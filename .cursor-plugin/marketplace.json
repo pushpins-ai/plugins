@@ -1,0 +1,16 @@
+{
+  "name": "pushpins",
+  "owner": {
+    "name": "PushPins"
+  },
+  "metadata": {
+    "description": "PushPins plugins for short-form video research"
+  },
+  "plugins": [
+    {
+      "name": "pushpins",
+      "source": "./cursor",
+      "description": "Your short-form video research for Instagram, TikTok and YouTube Shorts"
+    }
+  ]
+}
