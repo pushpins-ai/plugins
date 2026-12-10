@@ -1,6 +1,6 @@
 # PushPins plugins
 
-Plugins that connect AI assistants to [PushPins](https://pushpins.ai): your short-form video research for instagram, tiktok and youtube shorts. Each connects to the PushPins MCP server (https://mcp.pushpins.ai/) and adds 16 shortcut skills (/whoami, /videos-watchlist, /videos-global, /analyze, /channels-recap, /channels-add, /channels-search, /channels-suggest, /topics, /video-suggest, /hooks-watchlist, /hooks-global, /formats-watchlist, /formats-global, /rules, /analytics). A PushPins account is required; you sign in with PushPins the first time.
+Plugins that connect AI assistants to [PushPins](https://pushpins.ai): your short-form video and tiktok shop research for instagram, tiktok and youtube shorts. Each connects to the PushPins MCP server (https://mcp.pushpins.ai/) and adds 20 shortcut skills (/whoami, /videos-watchlist, /videos-global, /analyze, /channels-recap, /channels-add, /channels-search, /channels-suggest, /topics, /video-suggest, /hooks-watchlist, /hooks-global, /formats-watchlist, /formats-global, /rules, /analytics, /shops-recap, /shop-bestsellers, /shop-trending, /shops-add). A PushPins account is required; you sign in with PushPins the first time.
 
 | Folder | For |
 | --- | --- |

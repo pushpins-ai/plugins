@@ -1,7 +1,7 @@
 {
   "name": "pushpins",
-  "version": "1.0.0",
-  "description": "PushPins finds the short-form videos that beat their creator's usual views, breaks down why they worked (hook, format, structure, topic) and turns them into ideas for your niche. Recap channels, see which topics, hooks and formats are working in your Watchlist or across PushPins, discover new channels and analyze any video.",
+  "version": "1.1.0",
+  "description": "PushPins finds the short-form videos that beat their creator's usual views, breaks down why they worked (hook, format, structure, topic) and turns them into ideas for your niche. Recap channels, see which topics, hooks and formats are working in your Watchlist or across PushPins, discover new channels and analyze any video. For TikTok Shop sellers, follow competitor shops and see their sales trends, best sellers, fastest-growing products and new listings.",
   "author": {
     "name": "PushPins",
     "email": "hello@pushpins.ai",
@@ -16,14 +16,15 @@
     "tiktok",
     "instagram reels",
     "youtube shorts",
-    "content research"
+    "content research",
+    "tiktok shop"
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "PushPins",
     "shortDescription": "Your short-form video research",
-    "longDescription": "PushPins finds the short-form videos that beat their creator's usual views, breaks down why they worked (hook, format, structure, topic) and turns them into ideas for your niche. Recap channels, see which topics, hooks and formats are working in your Watchlist or across PushPins, discover new channels and analyze any video.",
+    "longDescription": "PushPins finds the short-form videos that beat their creator's usual views, breaks down why they worked (hook, format, structure, topic) and turns them into ideas for your niche. Recap channels, see which topics, hooks and formats are working in your Watchlist or across PushPins, discover new channels and analyze any video. For TikTok Shop sellers, follow competitor shops and see their sales trends, best sellers, fastest-growing products and new listings.",
     "developerName": "PushPins",
     "category": "Creativity",
     "capabilities": [
@@ -39,7 +40,8 @@
     "defaultPrompt": [
       "What hooks are working in my watchlist?",
       "Recap the TikTok channel of a creator I follow.",
-      "What are the top videos in my watchlist this month?"
+      "What are the top videos in my watchlist this month?",
+      "What's selling best in the TikTok Shops I follow?"
     ],
     "brandColor": "#E5432C",
     "logo": "./assets/logo.png",
@@ -70,10 +72,10 @@
               "expected_behavior": "Lists the best performing Watchlist videos with metrics and PushPins links."
             },
             {
-              "description": "Hook types from the Watchlist",
-              "prompt": "What hooks are working best for creators I follow?",
-              "tools_triggered": "top_hooks",
-              "expected_behavior": "Groups the Watchlist's hooks into types with example spoken hooks and PushPins links."
+              "description": "Best sellers in followed TikTok Shops",
+              "prompt": "What's selling best in the TikTok Shops I follow?",
+              "tools_triggered": "top_shop_products",
+              "expected_behavior": "Lists the best selling products across the followed shops with price, units sold and estimated revenue, grouped into themes, with each shop's PushPins link."
             },
             {
               "description": "Discover new channels",
@@ -101,7 +103,7 @@
         "commerce_description": "PushPins doesn't sell products or take payments in ChatGPT or Codex."
       },
       "publication": {
-        "release_notes": "Initial release: top videos from your Watchlist and across PushPins, channel recaps and discovery, the topics, hooks and formats that work, video analysis, ideas and your own channel analytics, with 16 shortcut skills."
+        "release_notes": "TikTok Shop research: shop overviews with sales trends, best sellers, trending and new products across the shops you follow, product sales history, and finding and following shops, with 4 new shortcut skills. New icon."
       }
     }
   }

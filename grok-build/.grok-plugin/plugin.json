@@ -1,7 +1,7 @@
 {
   "name": "pushpins",
-  "version": "1.0.0",
-  "description": "Your short-form video research for Instagram, TikTok and YouTube Shorts",
+  "version": "1.1.0",
+  "description": "Your short-form video and TikTok Shop research for Instagram, TikTok and YouTube Shorts",
   "author": {
     "name": "PushPins",
     "url": "https://pushpins.ai"
@@ -15,7 +15,8 @@
     "tiktok",
     "instagram reels",
     "youtube shorts",
-    "content research"
+    "content research",
+    "tiktok shop"
   ],
   "logo": "logo.png"
 }

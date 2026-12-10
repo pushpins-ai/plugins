@@ -1,8 +1,8 @@
 {
   "name": "pushpins",
   "displayName": "PushPins",
-  "version": "1.0.0",
-  "description": "Your short-form video research for Instagram, TikTok and YouTube Shorts",
+  "version": "1.1.0",
+  "description": "Your short-form video and TikTok Shop research for Instagram, TikTok and YouTube Shorts",
   "author": {
     "name": "PushPins"
   },
@@ -16,7 +16,8 @@
     "tiktok",
     "instagram reels",
     "youtube shorts",
-    "content research"
+    "content research",
+    "tiktok shop"
   ],
   "category": "integrations",
   "mcpServers": "./mcp.json"
